@@ -1,0 +1,11 @@
+# Python envs and binaries (rebuild: see README)
+envs/
+tools/bin/
+__pycache__/
+# Input documents (copyrighted standards / client files) and all outputs stay off git
+samples/**/*.pdf
+samples/**/*.PDF
+samples/**/*.rtf
+out/
+deliverables/
+logs/
